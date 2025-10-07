@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume Landing Page</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+<header class="navbar">
+  <div class="container">
+    <!-- Logo -->
+    <div class="logo">
+      <img src="images/logo.png" alt="Company Logo">
+    </div>
+
+    <!-- Navigation Links (Desktop) -->
+    <nav class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Our Services</a>
+      <a href="#">Pricing</a>
+      <a href="#">FAQ</a>
+    </nav>
+
+    <!-- Call To Action -->
+    <a href="#" class="btn btn-quote">Get A Quote</a>
+
+    <!-- Mobile Menu Icon -->
+    <div class="menu-icon" id="menu-icon">☰</div>
+  </div>
+
+  <!-- Mobile Sidebar Menu -->
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-header">
+      <img src="images/logo.png" alt="Company Logo">
+      <span class="close-btn" id="close-btn">&times;</span>
+    </div>
+
+    <nav class="mobile-nav-links">
+      <a href="#"><i class="fas fa-home"></i> Home</a>
+      <a href="#"><i class="fas fa-info-circle"></i> About Us</a>
+      <a href="#"><i class="fas fa-briefcase"></i> Our Services</a>
+      <a href="#"><i class="fas fa-tags"></i> Pricing</a>
+      <a href="#"><i class="fas fa-question-circle"></i> FAQ</a>
+    </nav>
+
+    <a href="#" class="btn-contact">CONTACT US</a>
+  </div>
+</header>
+
+<!-- Font Awesome for icons -->
+<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="hero-text">
+        <h1>Your Resume <span>Deserves A Yes</span> Let’s Make It Happen</h1>
+        <p>If your resume isn’t getting responses, it’s time for an upgrade. Get an ATS-optimized resume crafted by HR experts to help you land more interviews.</p>
+        <div class="hero-buttons">
+          <a href="#" class="btn">Resume Packages</a>
+          <a href="#" class="btn-outline">Contact Us</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-girl.png" alt="Hero Girl">
+        <div class="rating-card">
+          <img src="images/rating-card.png" alt="Rating Card">
+        </div>
+        <div class="resume-count">
+           <img src="images/resume-count.png" alt="resume-count">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You Get Section -->
+  <section class="features">
+    <div class="container">
+      <h2>You’re Not Just <span>Another Applicant</span> And Your Resume Shouldn’t Look Like One</h2>
+      <div class="feature-grid">
+        <div class="card">
+          <img src="images/icon1.png" alt="">
+          <h3>A Resume Format That Gets You Interviews</h3>
+          <p>Get a professionally written, keyword-optimized resume that lands in recruiter inboxes.</p>
+        </div>
+        <div class="card">
+          <img src="images/icon2.png" alt="">
+          <h3>A Cover Letter Style That Stands Out Strong</h3>
+          <p>Stand out with a cover letter that speaks directly to the role and reflects your strengths.</p>
+        </div>
+        <div class="card">
+          <img src="images/icon3.png" alt="">
+          <h3>A LinkedIn Profile That Works For You</h3>
+          <p>Attract the right eyes, start conversations, and show up in recruiter searches.</p>
+        </div>
+        <div class="card">
+          <img src="images/icon4.png" alt="">
+          <h3>An Interview Strategy That Builds Confidence</h3>
+          <p>Interview preparation with real HR professionals so you speak clearly confidently.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+ <!-- JS for mobile menu -->
+<script>
+  const menuIcon = document.getElementById('menu-icon');
+  const closeBtn = document.getElementById('close-btn');
+  const mobileMenu = document.getElementById('mobile-menu');
+
+  menuIcon.addEventListener('click', () => {
+    mobileMenu.classList.add('active');
+  });
+
+  closeBtn.addEventListener('click', () => {
+    mobileMenu.classList.remove('active');
+  });
+</script>
+
+  
+</body>
+</html>

@@ -1,0 +1,399 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  color: #333;
+  background: #fff;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Navbar */
+.navbar {
+  background: #fff;
+  padding: 18px 0;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+}
+
+.nav-links a {
+  color: #111;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #ff4b5c;
+}
+
+.btn {
+  background: #ff4b5c;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  box-shadow: 0 3px 10px rgba(255, 0, 0, 0.2);
+  transition: all 0.3s ease;
+}
+
+.btn-outline {
+  border: 2px solid #ff4b5c;
+  color: #ff4b5c;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.menu-icon.active {
+  display: block;
+}
+
+/* Hero Section */
+.hero {
+  background: #ffe6ea;
+  padding: 80px 0;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.hero-text h1 span {
+  color: #ff4b5c;
+  text-decoration: underline;
+}
+
+.hero-text p {
+  margin: 20px 0;
+  font-size: 16px;
+  color: #555;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* Hero Image */
+.hero-image {
+  flex: 1;
+  text-align: center;
+  position: relative;
+}
+
+.hero-image img {
+  max-width: 350px;
+}
+
+.rating-card {
+  position: absolute;
+  top: 220px;   
+  left: 100px;    
+}
+
+.rating-card img {
+  width: 200px;
+  height: 70px;
+  display: block; 
+}
+.resume-count {
+  bottom: 30px;
+  right: 100px;
+  position: absolute;
+}
+
+.resume-count img {
+  width: 150px;
+  height: 80px;
+  display: block;
+}
+
+/* ===============================
+   FEATURES SECTION
+================================= */
+.features {
+  background: #fff;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: #111;
+  max-width: 800px;
+  margin: 0 auto 60px;
+}
+
+.features h2 span {
+  color: #ff4b5c;
+}
+
+.feature-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 28px;
+  justify-items: center;
+}
+
+/* === Card === */
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  padding: 32px 24px;
+  text-align: center;
+  max-width: 280px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* === Card Image === */
+.card img {
+  width: 100%;
+  max-height: 140px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+/* === Card Heading === */
+.card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #111;
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+/* === Card Paragraph === */
+.card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* ===============================
+   RESPONSIVE
+================================= */
+@media (max-width: 768px) {
+  .features {
+    padding: 60px 16px;
+  }
+
+  .features h2 {
+    font-size: 26px;
+    margin-bottom: 40px;
+  }
+
+  .card {
+    max-width: 100%;
+    padding: 28px 20px;
+  }
+}
+
+/* ===============================
+   BUTTONS (unchanged)
+================================= */
+.btn, .btn-outline {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #e84150;
+  transform: scale(1.05);
+}
+
+.btn-outline:hover {
+  background-color: #ff4b5c;
+  color: #fff;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   NAVIGATION (kept original)
+================================= */
+@media (max-width: 900px) {
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    background: #fff;
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    text-align: center;
+    gap: 20px;
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .btn-quote {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+}
+
+/* ===== Mobile Sidebar Menu ===== */
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: -100%;
+  width: 80%;
+  height: 100%;
+  background: #ffe6e9;
+  transition: left 0.3s ease;
+  box-shadow: 2px 0 15px rgba(0, 0, 0, 0.2);
+  z-index: 999;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mobile-menu.active {
+  left: 0;
+}
+
+/* Header inside mobile menu */
+.mobile-menu-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.mobile-menu-header img {
+  height: 45px;
+}
+
+.close-btn {
+  font-size: 28px;
+  color: #ff1f3d;
+  cursor: pointer;
+}
+
+/* Links */
+.mobile-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.mobile-nav-links a {
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 18px;
+}
+
+.mobile-nav-links a i {
+  color: #ff1f3d;
+  font-size: 20px;
+}
+
+.mobile-nav-links a:hover {
+  color: #ff1f3d;
+}
+
+/* Contact Button */
+.btn-contact {
+  background: #ff1f3d;
+  color: #fff;
+  text-align: center;
+  padding: 14px 0;
+  border-radius: 40px;
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 16px;
+  box-shadow: 0 6px 15px rgba(255, 31, 61, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-contact:hover {
+  background: #e61b36;
+  transform: scale(1.03);
+}
+
+/* Responsive behavior */
+@media (max-width: 900px) {
+  .nav-links,
+  .btn-quote {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+    font-size: 28px;
+    cursor: pointer;
+  }
+}
